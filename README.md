@@ -1,12 +1,14 @@
 # SparkBox
 
-**One command turns a NAS, a mini PC, a Linux machine, a Windows PC or a Mac into a home media server and private cloud, with the apps already connected to each other.**
+**One command turns a NAS, a mini PC, a Linux machine, a Windows PC or a Mac into an automated home media server and private cloud, with the apps already connected to each other.**
 
 SparkBox installs Jellyfin, Sonarr, Radarr, Prowlarr, Bazarr, Seerr and a downloader behind a VPN, plus 70+ other self-hosted apps, on hardware you already own. Then it does the part that normally takes a weekend: it connects the apps to each other, and you manage everything from one dashboard.
 
 **Website, downloads and guides: [tomsparkbox.com](https://tomsparkbox.com)**
 
-![The SparkBox dashboard overview, showing app health, running containers and VPN status](images/dashboard-overview.png)
+![The SparkBox dashboard in the Theater theme: a cinema style home screen with continue watching, recently added posters and your apps](images/theater-overview.jpg)
+
+*Shown: the Theater theme, one of the dashboard themes that come with SparkBox Legend.*
 
 ## Install
 
@@ -54,6 +56,8 @@ More than 70 apps are one click each from the dashboard's App Store, for example
 ![The SparkBox App Store, where each app is turned on with a switch](images/app-store.png)
 
 ### One dashboard
+
+![The SparkBox dashboard overview, showing app health, running containers and VPN status](images/dashboard-overview.png)
 
 The dashboard shows what is running and what is healthy, installs and removes apps, applies updates and runs backups. SparkBox connects the apps, backs them up and keeps them updated.
 
